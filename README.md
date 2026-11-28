@@ -85,7 +85,7 @@ Adrift is under active development. Future updates will focus on environmental r
 
 ## Credits
 
-Third-party models, textures and audio belong to their respective creators and are subject to their original licenses.
+Third-party models, textures and audio belong to their respective creators and are subject to their original licenses.And Special Thanks to www.technofayez.com
 
 ---
 
