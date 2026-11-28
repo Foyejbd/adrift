@@ -1,0 +1,47 @@
+ADRIFT: BAY OF SURVIVAL — FULL GAME + VOICE NARRATION
+
+This archive is the complete Vite/React/Three.js project, including the 3D assets,
+environment files and all four supplied narration recordings.
+
+VOICE FILES INCLUDED:
+  public/audio/dalal1.wav
+  public/audio/dalal2.wav
+  public/audio/dalal3.wav
+  public/audio/dalal4.wav
+
+The opening boat cutscene references these exact public paths in sequence:
+  /audio/dalal1.wav
+  /audio/dalal2.wav
+  /audio/dalal3.wav
+  /audio/dalal4.wav
+
+OPTION A — NODE.JS HOSTING (cPanel Node.js App, VPS, or similar)
+1. Upload and extract the entire adrift-upgraded folder to your hosting account.
+2. Select a supported Node.js runtime (Node 20+ recommended).
+3. Set the application root to the extracted adrift-upgraded folder.
+4. Set the startup file to server.js.
+5. Run: npm install
+6. Run: npm run build
+7. Start/restart the Node.js application. The server uses process.env.PORT.
+8. Open your domain over HTTPS. Allow audio playback after the player taps Begin Journey;
+   mobile browsers block unsolicited audio before a user gesture.
+
+OPTION B — STATIC HOSTING (Netlify, Vercel static output, or cPanel public_html)
+1. On a computer or Node-enabled build environment, run: npm install
+2. Run: npm run build
+3. Upload the CONTENTS of the generated dist folder to the hosting document root.
+4. Confirm these files exist on the host:
+     /audio/dalal1.wav
+     /audio/dalal2.wav
+     /audio/dalal3.wav
+     /audio/dalal4.wav
+   Vite copies public/audio into dist/audio during the build.
+
+IMPORTANT
+- Do not upload only src/. The built dist folder is what static hosting serves.
+- Do not remove public/assets or public/audio before building.
+- This archive includes source and assets, not node_modules or a prebuilt dist folder.
+- A production build was not completed in this environment because npm dependency
+  installation did not finish. Run npm install and npm run build on the target host/build
+  environment before publishing.
+- HTTPS is strongly recommended for fullscreen/orientation APIs and browser audio policies.

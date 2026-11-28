@@ -1,0 +1,5 @@
+Adrift v115 - Textured human arm
+Based on v114, retaining its survival rules and local save keys.
+Replaces the primitive hand with the supplied textured human right arm, adapted from the original bind-pose mesh. The black duplicate outline mesh is excluded. Standard PBR skin/fabric materials and a skin normal map are included in the new GLB. The arm sits lower at idle, rises with tools and reaches during pickup. Axe and arm share a transform. A separate first-person rendering pass prevents world geometry clipping and world shadows on the arm. The hand is a static mesh pose with whole-arm movement, not independently animated fingers.
+Credit: Free FPS-Hand's by Askasknot, https://sketchfab.com/3d-models/free-fps-hands-2111009606fa4a07b355413ffa3c74f9 , CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Modified geometry, materials, and placement. Original license retained in public/assets/expansion/hands/license.txt.
+Validation: TypeScript transpilation and GLB structure checked; production build and Android visual tests not performed.

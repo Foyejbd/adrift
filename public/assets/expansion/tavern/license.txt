@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low-Poly Tavern Kit
+* source:	https://sketchfab.com/3d-models/low-poly-tavern-kit-5997b7388c324165b484e2c20324d33b
+* author:	jabbawookie (https://sketchfab.com/jabbawookie)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low-Poly Tavern Kit" (https://sketchfab.com/3d-models/low-poly-tavern-kit-5997b7388c324165b484e2c20324d33b) by jabbawookie (https://sketchfab.com/jabbawookie) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)

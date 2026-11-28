@@ -1,0 +1,28 @@
+Adrift Sea & Environment Integration
+
+Source basis:
+- Merged the uploaded Adrift Bay Expedition workspace climate system (js/climate.js) into the existing React/Three.js game.
+- Did not replace the game with the uploaded standalone HTML experience.
+
+Integrated:
+- Procedural multi-scale cloud texture and sky shader.
+- Dusk/sunset color grading and sun path.
+- Night moonlight and procedural star field.
+- Animated ocean shader with wave motion, depth-based water color, Fresnel reflections and shoreline foam.
+- Terrain surface texture modulation.
+- Mobile-scaled rain particle streaks, mist and storm lightning.
+- Climate update synchronized with the existing game's time, weather and intro state.
+
+Files changed:
+- src/islandClimate.ts (new)
+- src/App.tsx (integrates climate controller and removes duplicate old sky update)
+
+Validation:
+- ZIP structure/integrity checked after packaging.
+- TypeScript parser check reports no source syntax/type errors beyond missing installed React/Three dependencies in the packaging environment.
+- Full npm production build and real Android WebGL playtest remain pending; do not treat this as device-verified.
+
+Install:
+- Extract over the existing project folder.
+- Preserve public/assets and public/audio.
+- No package dependency changes are required.

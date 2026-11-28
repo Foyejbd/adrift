@@ -1,0 +1,5 @@
+Adrift v114 - Starter progression and grip correction
+Based on the user-uploaded v113 Hand-HUD ZIP, not the separate v113 progression build.
+Loose stones and driftwood are collectible without tools. Added more coastal pickups and a starter cluster near the spawn. Tree and boulder damage requires an owned and equipped stone axe. Crafting costs 2 wood and 2 stone and auto-equips the axe. Guide targets and inventory instructions updated.
+Replaced the imported open-ended arms and unaligned axe with a closed custom right-hand viewmodel and grip-aligned stone axe. The arm is positioned lower and extends outside the screen. Original assets remain bundled. Existing save key, ocean, fishing, houses, furniture and narration retained.
+Validation: 10 harvest-gate tests, TypeScript syntax, ZIP integrity. No Android visual test or production build (dependencies unavailable).

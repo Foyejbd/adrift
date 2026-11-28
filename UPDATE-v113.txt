@@ -1,0 +1,4 @@
+Adrift v113 - first-person grip and top inventory
+Based on the uploaded v112 Ocean Fishing source. Existing assets, narration, save keys and gameplay preserved.
+Top-center responsive hotbar. Rigged right-palm anchor for held equipment, curled fingers, connected fallback arm, smaller axe, shared swing/reach transforms and fishing-line update. Equipment hidden during pickup and restored afterward. No changes to world generation.
+Validation: TypeScript transpilation and ZIP integrity; production build and visual device testing not verified (dependencies not installed).

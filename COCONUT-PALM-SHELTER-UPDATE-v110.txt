@@ -1,0 +1,16 @@
+Adrift v110 - Coconut Palm & Shelter Update
+
+Changes:
+- Coastal coconut palms no longer use the exporter-dependent PalmTree FBX variants that appeared sideways in the user's mobile screenshot.
+- Replaced coastal palms with an upright world-Y coconut palm: curved tapered trunk, root flare, radial fronds, visible coconuts and ground shadow.
+- Added a terrain-slope check to avoid placing palms on steep coastal ground.
+- Kept original detailed FBX broadleaf, birch, maple and pine trees for inland forest areas.
+- Reduced palm rendering to one trunk mesh, one combined frond mesh, four coconuts and a ground shadow for mobile performance.
+- Replaced shelter placeholder with an A-frame palm-thatched lean-to built from support poles, ridge beam, cross braces, layered thatch roof and sleeping mat.
+- Renamed the shelter recipe and updated the field-guide instruction.
+- Existing blueprint confirmation, resource checks, local autosave, climate, wildlife and boat narration are retained.
+
+Verification:
+- TypeScript transpileModule syntax check: passed (0 diagnostics).
+- ZIP integrity: checked after packaging.
+- Full Vite production build and Android device playtest: not completed in this environment.

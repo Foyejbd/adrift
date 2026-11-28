@@ -1,0 +1,11 @@
+Model Information:
+* title:	Free Pack - Wood Logs
+* source:	https://sketchfab.com/3d-models/free-pack-wood-logs-0d4e1fca88e9470f81041901c5f16683
+* author:	PolyOne Studio (https://sketchfab.com/polyone)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Free Pack - Wood Logs" (https://sketchfab.com/3d-models/free-pack-wood-logs-0d4e1fca88e9470f81041901c5f16683) by PolyOne Studio (https://sketchfab.com/polyone) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

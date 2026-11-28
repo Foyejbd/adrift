@@ -1,0 +1,6 @@
+{
+  "name": "Adrift: Bay of Survival",
+  "description": "A first-person 3D island survival game set in the Bay of Bengal featuring dynamic weather, day-night cycles, resource gathering, crafting, and 3D nature assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

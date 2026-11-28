@@ -1,0 +1,16 @@
+Adrift Gameplay Update v109
+
+Included:
+- Re-enabled the original detailed Quaternius PalmTree_1..5 FBX models for coastal spawning. The asset loader's trunk-material axis detection and bottom-centre pivot normalization are retained.
+- Added visible coconuts below the palm crown and 1-3 loose harvestable coconuts around each coastal palm.
+- Chopping a Coastal Coconut Palm now grants 2 additional coconuts, wood and palm leaves.
+- Increased island tree count (mobile 48 -> 62; desktop 84 -> 104).
+- Added Palm-fibre Rope recipe (3 palm leaves).
+- Added Rainwater Catcher build recipe (4 wood, 5 leaves, 1 stone), with a rain-only interaction that restores thirst.
+- Placeable crafting recipes now open a blueprint confirmation panel showing material costs. Materials are deducted only after the placement function confirms success.
+- Expanded the field guide with coconut and rope objectives and resource guidance.
+- Existing climate engine, survival systems, local save and four boat narration WAV files are preserved.
+
+Verification:
+- TypeScript transpileModule syntax checks passed for App.tsx, natureAssets.ts, islandClimate.ts and wildlife.ts.
+- Full tsc/build could not be completed because npm dependencies were unavailable in this build environment. No claim of full production build or Android playtest is made.

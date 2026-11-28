@@ -1,0 +1,2 @@
+Adrift v116 - Axe grip pose
+Uses the original human hand skeleton weights to bake a separate curled pose: four fingers bent at their joints and thumb opposed. Axe handle repositioned and narrowed to fit the grip. Open hand retained for idle and pickup; both models share existing swing motion. No gameplay or save schema changes. Android visual verification pending. Original CC BY 4.0 credit retained.

@@ -1,0 +1,6 @@
+ADRIFT v111 - Cabin and furniture expansion (source build)
+Install: npm install, npm run dev. For hosting: npm run build, upload contents of dist.
+Existing v110 climate, narration and local-save key retained.
+Craft Wooden Cabin: 24 wood, 4 rope, 6 leaves. Face open level ground; cabin doorway faces +Z. Enter and face a free interior spot to place furniture. Bed or shelter: Grab/Use to choose 2, 4 or 8 hours of sleep. Chair restores stamina. Bow is slot 7; craft arrows separately.
+All four supplied asset packs included, with original licenses and public/asset-credits.txt. Tavern lantern used; bed/table/chair are procedural. Bow uses simplified directional hit detection, not projectile physics. First-person hands use existing reach animation, not rig-specific finger animation.
+Validation: TS syntax transpilation and archive integrity. Dependency install unavailable offline; production build and mobile gameplay not verified.

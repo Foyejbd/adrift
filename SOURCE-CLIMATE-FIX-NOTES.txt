@@ -1,0 +1,18 @@
+Adrift Source Climate Integration Fix
+
+This update corrects the earlier incomplete climate integration.
+
+Changes:
+- Uses the supplied saveweb2zip climate shader as the single source for sky, ocean, reflections, foam, mist and rain.
+- Converts sky ray directions into world space before evaluating sun/moon direction.
+- Shrinks the sun to a crisp disc with a restrained halo; removes the previous broad glow that appeared as a huge white circle.
+- Shrinks the moon highlight.
+- Removes the game's duplicate square-point rain emitter; the climate shader's diagonal line-segment rain is now the only rain renderer.
+- Removes the old CPU ocean wave displacement and duplicate shoreline foam ring; the source climate ocean shader now owns water movement and foam.
+- Preserves the existing survival project, public assets, and four opening narration WAV files.
+
+Verification:
+- App.tsx TypeScript transpilation: PASS
+- islandClimate.ts TypeScript transpilation: PASS
+- Four dalal*.wav narration files present.
+- Full production build and Android visual/GPU test have not yet been run.

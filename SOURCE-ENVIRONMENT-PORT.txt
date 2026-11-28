@@ -1,0 +1,18 @@
+SOURCE ENVIRONMENT PORT
+
+Source archive: saveweb2zip-com-adrift-bay-expedition-workspace-422648-chatgpt-site (1).zip
+
+Inspected source components:
+- js/climate.js: procedural sky shader, layered cloud noise, dusk/sun/moon/stars, storm/mist/rain, and ocean shader.
+- images/coast.jpg: an aerial rocky tropical coastline photograph used by the source project's title-screen CSS, not an in-game 3D terrain mesh.
+
+Integration into the React/Three.js survival game:
+- Retained the ported TypeScript island climate module (src/islandClimate.ts), which uses the source's procedural atmosphere and shader-driven sea approach.
+- Added a terrain-following 3D sandy beach ribbon calculated from the game's actual terrain-height function, with dry-to-wet sand vertex colors and a procedural sand grain texture.
+- Widened the beach-to-grass transition on the terrain.
+- Added the source coast photograph to the title screen only, matching its original use in the supplied workspace.
+- Kept the survival game's existing animals, crafting, building, save and mobile control systems.
+
+Validation:
+- ZIP integrity is checked after packaging.
+- Full npm build / Android browser performance validation is not claimed unless separately completed.

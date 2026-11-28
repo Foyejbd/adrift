@@ -1,0 +1,19 @@
+Adrift - Realistic Tropical Visual Pass
+
+Based on the user's approved beach-and-ocean reference screenshot.
+
+Included in this update:
+- Reworked ocean shader with turquoise shallows, coastal teal, deeper blue water, multi-scale moving wave detail, Fresnel sky reflection, sun glints and animated shoreline foam.
+- Refined sand / wet-sand / grass vertex color transition and higher-detail procedural ground grain.
+- Increased terrain mesh resolution moderately for smoother beach and island silhouettes.
+- Refined mobile HUD panels with restrained glass styling, more readable spacing and a clear Bag / Craft action.
+- Removed the distracting 3D Asset Pack link from the in-game day/time panel; asset inspector remains available on the title screen.
+- Retained existing wildlife, survival, crafting, local save, tutorial, fishing, building and landscape/fullscreen orientation systems.
+- Added mobile-safe global viewport and canvas styling.
+
+Validation:
+- TypeScript transpilation syntax check passed for src/App.tsx and src/islandClimate.ts.
+- Full npm production build and actual Android WebGL/FPS testing have not been completed in this environment.
+- Water/lighting appearance should be reviewed on the target Android phone after install; WebGL GPU and browser support can affect the final look.
+
+Install patch by extracting over the existing adrift-upgraded project. Preserve public/assets and public/audio. No package dependency changes are required.
