@@ -1,20 +1,96 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Adrift: Bay of Survival
 
-# Run and deploy your AI Studio app
+**Explore. Craft. Build. Hunt. Survive.**
 
-This contains everything you need to run your app locally.
+Adrift is an immersive first-person 3D survival game where players become stranded on a remote tropical island after a devastating shipwreck. With limited resources, players must explore the wilderness, craft tools, build shelters and survive the dangers of nature.
 
-View your app in AI Studio: https://ai.studio/apps/64bc62ba-29e4-464b-a71c-566ca510d9d6
+## Game Features
+
+- Open-world tropical island exploration
+- Dynamic day and night cycle
+- Animated ocean waves and atmospheric skies
+- Dynamic weather with rain and clouds
+- Health, hunger, thirst, stamina and warmth systems
+- Resource gathering and inventory management
+- Tool and weapon crafting
+- Blueprint-based shelter construction
+- Wooden houses and furniture
+- Hunting and fishing
+- Wildlife and hostile animals
+- Campfire cooking
+- First-person human arms and tool handling
+- Story introduction with voice narration
+- Environmental sound effects
+- Automatic local game saving
+- Mobile landscape and fullscreen support
+- Desktop and touchscreen controls
+
+## How to Survive
+
+1. Explore the beach and collect driftwood and small stones.
+2. Craft your first stone axe.
+3. Chop trees and gather additional resources.
+4. Build a campfire and cook food.
+5. Construct a shelter using building blueprints.
+6. Craft weapons, hunt animals and catch fish.
+7. Upgrade your shelter into a wooden house.
+8. Survive changing weather and dangerous nights.
+
+## Controls
+
+| Action | Control |
+|---|---|
+| Movement | WASD / Mobile joystick |
+| Jump | Space / Jump button |
+| Interact | E / Grab button |
+| Attack | Mouse / Hit button |
+| Inventory | Tab / Bag button |
+| Equipment | Hotbar |
+
+## Technology
+
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
+- WebGL
+- Vite
+- Local Storage
+- GitHub Actions
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev
+```
 
+## Production Build
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm run build
+```
+
+## Deployment
+
+The project supports automatic deployment through GitHub Actions and GitHub Pages.
+
+## Current Version
+
+**v116 — Realistic Arms & Natural Tool Grip**
+
+## Development Status
+
+Adrift is under active development. Future updates will focus on environmental realism, advanced construction, improved animations, wildlife behaviour, exploration and gameplay performance.
+
+## Credits
+
+Third-party models, textures and audio belong to their respective creators and are subject to their original licenses.
+
+---
+
+**ADRIFT: BAY OF SURVIVAL**
+
+*The ocean took everything. The island gives you one chance.*
+
+**How long can you survive?**
